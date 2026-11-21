@@ -1,0 +1,11 @@
+# só o código necessário para rerodar sobe para o GitHub
+dados/
+resultados/
+fig/
+*.webm
+*.mp4
+*.pt
+__pycache__/
+*.log
+weights/
+modelos/terceiros/

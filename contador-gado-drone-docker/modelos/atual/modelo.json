@@ -1,0 +1,10 @@
+{
+  "nome": "cattle-detection-yolov8",
+  "origem": "https://huggingface.co/nsagatov1/cattle-detection-yolov8 (arquivo best.pt)",
+  "licenca": "AGPL-3.0",
+  "baixado_em": "2026-11-21",
+  "sha256": "62e409e71e6de3cff0742ee3df594cd4d20a2b313d3f9e6d93557b5a6c05b18d",
+  "classes": {"0": "cow"},
+  "metricas_declaradas_pelo_autor": {"mAP50": 0.96045, "mAP50_95": 0.74968, "precisao": 0.94552, "recall": 0.91129},
+  "observacao": "Usado como veio, sem treino nosso. As métricas acima são do autor, em dados que não são os nossos."
+}

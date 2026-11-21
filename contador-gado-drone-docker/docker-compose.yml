@@ -1,0 +1,27 @@
+services:
+  contador:
+    build: .
+    image: contador-gado:1.0
+    init: true
+    shm_size: "2gb"
+    environment:
+      ENTRADA: /dados/entrada
+      SAIDA: /dados/saida
+      MODO: estoque
+      CONF: "0.25"
+      IMGSZ: "1920"
+      MAX_DET: "1000"
+      RASTREADOR: bytetrack.yaml
+      PASSO: "2"
+      JANELA: "50"
+      SALVAR_VIDEO: "1"
+    volumes:
+      - ./dados:/dados
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: "no"

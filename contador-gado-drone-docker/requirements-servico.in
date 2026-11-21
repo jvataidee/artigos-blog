@@ -1,0 +1,3 @@
+# dependências diretas do serviço; o lock com hashes é gerado a partir da lista completa do que o pip instala sobre a base
+ultralytics==8.4.142
+lap==0.5.14
