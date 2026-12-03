@@ -1,0 +1,23 @@
+# só o código necessário para rerodar sobe para o GitHub
+dados/
+imagens/
+descartadas/
+fig/
+imagens_do_trabalho/
+resultados/
+resultados_v1/
+figuras.py
+trechos.py
+trechos_saida.txt
+*_v1.py
+protocolo.md
+*.log
+lightning_logs/
+__pycache__/
+.env
+*.sh
+figuras_corpo.py
+trechos2.py
+trechos2_saida.txt
+um_ano_saida.txt
+.ruff_cache/
